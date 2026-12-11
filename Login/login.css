@@ -1,0 +1,92 @@
+@import url('https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&display=swap');
+*{
+    font-family: "Rubik", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: weight;
+    font-style: normal;
+}
+
+
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: url(paul-earle-wVjd0eWNqI8-unsplash.jpg);
+    background-size: cover;
+    background-position: center;
+}
+
+
+.container{
+    width: 420px;
+    background-color: transparent;
+    border: 2px solid rgba(0, 0, 0, 0.425);
+    border-radius: 10px;
+    box-shadow :rgba(0, 0, 0, 0.35) 0px 5px 15px;
+    color: #fff;
+    padding: 50px 40px;
+}
+
+.container h1{
+font-size: 50px;
+text-align: center;
+}
+
+
+.inputdabox{
+position: relative;
+width: 100%;
+height: 40px;
+margin:30px 0;
+padding: 3px;
+}
+.inputdabox input{
+border-radius: 30px;
+border: 1px solid white;
+width: 100%;
+height: 100%;
+outline: none;
+background-color: transparent;
+color: #fff;
+font-size: 16px;
+
+}
+
+::placeholder{
+color: #fff;
+font-size: 100%;
+}
+.botãologin button{
+    display: flex;
+    border-radius: 15px;
+    border: transparent;
+    padding: 10px 200px 10px 200px;
+    font-size: 15px;
+
+   
+}
+
+button:hover{
+transform: scale(1.02);
+box-shadow: rgba(17, 12, 46, 0.15) 0px 48px 100px 0px;
+}
+
+.Abaixodoinput{
+margin:-5px
+
+}
+
+.Abaixodoinput a{
+padding:45px;
+text-decoration: none;
+}
+
+.register a{
+padding: 5px;
+text-decoration: none;
+}
+
+.register{
+text-align: center;
+}
